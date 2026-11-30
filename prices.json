@@ -1,5 +1,5 @@
 {
-  "updated": "29/Nov/2026",
+  "updated": "30/Nov/2026",
   "stations": [
     {
       "name": "Co-Op L'Aumone",
@@ -393,14 +393,14 @@
     },
     {
       "name": "ATF Barras",
-      "unleaded": 180.9,
-      "diesel": 196.9,
+      "unleaded": 182.9,
+      "diesel": 198.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "ATF Managed. 2ppl off Weds & Sunday.",
-      "date": "29/Nov",
+      "date": "30/Nov",
       "group": "atf",
       "lat": 49.48624,
       "lng": -2.56488,
@@ -408,16 +408,16 @@
     }
   ],
   "average": {
-    "unleaded": 185.6,
-    "diesel": 200.9
+    "unleaded": 185.7,
+    "diesel": 201
   },
   "brent_crude": {
     "high": 130.59,
     "high_date": "Mar '22",
     "low": 55.81,
     "low_date": "Jan '21",
-    "last_week": 91.98,
-    "today": 90.84
+    "last_week": 92.57,
+    "today": 91.61
   },
   "heating_oil": {
     "suppliers": [
