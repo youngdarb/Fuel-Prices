@@ -318,14 +318,14 @@
     },
     {
       "name": "St Martins Garage (CIFL)",
-      "unleaded": 183.9,
-      "diesel": 198.9,
+      "unleaded": 181.9,
+      "diesel": 197.9,
       "super": 197.9,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "23/Nov",
+      "date": "01/Dec",
       "group": null,
       "lat": 49.43682,
       "lng": -2.55421,
@@ -408,7 +408,7 @@
     }
   ],
   "average": {
-    "unleaded": 185.6,
+    "unleaded": 185.5,
     "diesel": 200.8
   },
   "brent_crude": {
