@@ -33,14 +33,14 @@
     },
     {
       "name": "Northern Motor Works",
-      "unleaded": 185.9,
+      "unleaded": 184.9,
       "diesel": 199.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL",
-      "date": "27/Nov",
+      "date": "01/Dec",
       "group": null,
       "lat": 49.47907,
       "lng": -2.52142,
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 89.37,
-    "today": 89.2
+    "today": 91.6
   },
   "heating_oil": {
     "suppliers": [
