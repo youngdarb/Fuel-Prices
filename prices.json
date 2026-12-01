@@ -123,14 +123,14 @@
     },
     {
       "name": "Doyle Motors",
-      "unleaded": 185.9,
-      "diesel": 200.9,
+      "unleaded": 183.9,
+      "diesel": 199.9,
       "super": 196.9,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL 2p off with Loyalty Card. Super is 97 RON",
-      "date": "26/Nov",
+      "date": "01/Dec",
       "group": null,
       "lat": 49.4582297,
       "lng": -2.5456378,
@@ -153,14 +153,14 @@
     },
     {
       "name": "Jeffrey's Service Station (CIFL)",
-      "unleaded": 185.9,
-      "diesel": 200.9,
-      "super": 197.9,
+      "unleaded": 183.9,
+      "diesel": 199.9,
+      "super": 195.9,
       "marine": null,
       "bio_diesel": 239.9,
       "df_diesel": null,
       "notes": "CIFL OWNED. Super is 97 RON",
-      "date": "26/Nov",
+      "date": "01/Dec",
       "group": null,
       "lat": 49.4462445,
       "lng": -2.55357,
@@ -320,7 +320,7 @@
       "name": "St Martins Garage (CIFL)",
       "unleaded": 181.9,
       "diesel": 197.9,
-      "super": 197.9,
+      "super": 195.9,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
@@ -408,8 +408,8 @@
     }
   ],
   "average": {
-    "unleaded": 185.5,
-    "diesel": 200.8
+    "unleaded": 185.4,
+    "diesel": 200.7
   },
   "brent_crude": {
     "high": 130.59,
