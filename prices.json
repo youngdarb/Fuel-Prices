@@ -175,7 +175,7 @@
       "bio_diesel": null,
       "df_diesel": 116.9,
       "notes": "4p off with Rubis Card",
-      "date": "30/Nov",
+      "date": "01/Dec",
       "group": null,
       "lat": 49.4867,
       "lng": -2.51968,
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 89.37,
-    "today": 89.14
+    "today": 89.34
   },
   "heating_oil": {
     "suppliers": [
