@@ -1,5 +1,5 @@
 {
-  "updated": "02/Dec/2026",
+  "updated": "03/Dec/2026",
   "stations": [
     {
       "name": "Co-Op L'Aumone",
@@ -78,14 +78,14 @@
     },
     {
       "name": "ATF Castel (Thompsons)",
-      "unleaded": 180.9,
-      "diesel": 196.9,
+      "unleaded": 182.9,
+      "diesel": 198.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "ATF Managed. 2ppl off Weds & Sunday.",
-      "date": "02/Dec",
+      "date": "03/Dec",
       "group": "atf",
       "lat": 49.4582681,
       "lng": -2.5750682,
@@ -393,14 +393,14 @@
     },
     {
       "name": "ATF Barras",
-      "unleaded": 180.9,
-      "diesel": 196.9,
+      "unleaded": 182.9,
+      "diesel": 198.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "ATF Managed. 2ppl off Weds & Sunday.",
-      "date": "02/Dec",
+      "date": "03/Dec",
       "group": "atf",
       "lat": 49.48624,
       "lng": -2.56488,
@@ -408,16 +408,16 @@
     }
   ],
   "average": {
-    "unleaded": 184.9,
-    "diesel": 200.4
+    "unleaded": 185.1,
+    "diesel": 200.6
   },
   "brent_crude": {
     "high": 130.59,
     "high_date": "Mar '22",
     "low": 55.81,
     "low_date": "Jan '21",
-    "last_week": 91.4,
-    "today": 96.31
+    "last_week": 94.61,
+    "today": 91.22
   },
   "heating_oil": {
     "suppliers": [
