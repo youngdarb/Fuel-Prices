@@ -1,5 +1,5 @@
 {
-  "updated": "03/Dec/2026",
+  "updated": "05/Dec/2026",
   "stations": [
     {
       "name": "Co-Op L'Aumone",
@@ -416,8 +416,8 @@
     "high_date": "Mar '22",
     "low": 55.81,
     "low_date": "Jan '21",
-    "last_week": 94.61,
-    "today": 91.22
+    "last_week": 95.44,
+    "today": 91.63
   },
   "heating_oil": {
     "suppliers": [
