@@ -466,7 +466,12 @@ body {
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <input id="sp-url" type="text" placeholder="https://their-website.com" style="flex:1;min-width:180px;padding:9px 12px;border:1px solid #d4dbd5;border-radius:8px;font-size:0.9rem;font-family:inherit">
-        <input id="sp-image" type="text" placeholder="Logo image URL (optional)" style="flex:1;min-width:180px;padding:9px 12px;border:1px solid #d4dbd5;border-radius:8px;font-size:0.9rem;font-family:inherit">
+        <input id="sp-image" type="text" placeholder="Logo (upload below, or paste a URL)" style="flex:1;min-width:180px;padding:9px 12px;border:1px solid #d4dbd5;border-radius:8px;font-size:0.9rem;font-family:inherit">
+        <label style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;background:#eef1fa;border:1px solid #d4dbd5;border-radius:8px;font-size:0.85rem;font-weight:700;color:#1a3a6e;cursor:pointer;white-space:nowrap">
+          Upload logo
+          <input id="sp-file" type="file" accept="image/png,image/jpeg,image/webp" style="display:none" onchange="uploadSponsorLogo(this)">
+        </label>
+        <span id="sp-upload-status" style="font-size:0.8rem;color:#888"></span>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
         <select id="sp-slot" style="padding:9px 10px;border:1px solid #d4dbd5;border-radius:8px;font-size:0.85rem;font-family:inherit">
@@ -705,6 +710,60 @@ function renderSponsorList() {
     </div>`).join('');
 }
 
+
+// Resize the chosen logo in the browser, then hand it to the publish function,
+// which commits it to the site. Saves the advertiser having to host an image.
+async function uploadSponsorLogo(input) {
+  const file = input.files && input.files[0];
+  if (!file) return;
+  const status = document.getElementById('sp-upload-status');
+  const secret = sessionStorage.getItem('fuel_admin_hash');
+  if (!secret) { status.textContent = 'Session expired, log in again.'; return; }
+
+  status.style.color = '#888';
+  status.textContent = 'Uploading…';
+  try {
+    const dataUrl = await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error('Could not read that file'));
+      reader.onload = () => {
+        const img = new Image();
+        img.onerror = () => reject(new Error('That file is not a valid image'));
+        img.onload = () => {
+          const maxW = 400, maxH = 200;
+          let { width: w, height: h } = img;
+          const scale = Math.min(1, maxW / w, maxH / h);
+          w = Math.round(w * scale); h = Math.round(h * scale);
+          const c = document.createElement('canvas');
+          c.width = w; c.height = h;
+          c.getContext('2d').drawImage(img, 0, 0, w, h);
+          const png = /png/i.test(file.type);
+          resolve(c.toDataURL(png ? 'image/png' : 'image/jpeg', png ? undefined : 0.85));
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    const ext = /png/i.test(file.type) ? 'png' : 'jpg';
+    const res = await fetch('/.netlify/functions/publish', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ secret, action: 'upload-image', filename: `logo.${ext}`, dataBase64: dataUrl })
+    });
+    const json = await res.json().catch(() => ({}));
+    if (!res.ok || !json.url) throw new Error(json.error || 'Upload failed');
+
+    document.getElementById('sp-image').value = json.url;
+    status.style.color = '#1a7a48';
+    status.textContent = 'Logo uploaded, live in a few minutes.';
+  } catch (e) {
+    status.style.color = '#c0392b';
+    status.textContent = e.message;
+  } finally {
+    input.value = '';
+  }
+}
 function addSponsor() {
   const name = document.getElementById('sp-name').value.trim();
   if (!name) { alert('Please enter a business name.'); return; }

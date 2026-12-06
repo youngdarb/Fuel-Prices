@@ -50,6 +50,6 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html
-          git commit -m "Refresh static price table for crawlers [skip ci]"
+          git commit -m "Refresh static price table for crawlers"
           git pull --rebase origin main
           git push origin main

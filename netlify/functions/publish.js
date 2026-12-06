@@ -71,6 +71,26 @@ exports.handler = async function (event) {
       return { statusCode: 200, headers: corsHeaders, body: json };
     }
 
+
+    // Sponsor logo upload: the admin panel sends a resized image, we commit it
+    // to sponsors/ so it is served from the site and no external URL is needed.
+    if (action === 'upload-image') {
+      const { filename, dataBase64 } = JSON.parse(event.body);
+      const safe = String(filename || 'logo.png').toLowerCase().replace(/[^a-z0-9._-]/g, '-').slice(-60);
+      if (!/\.(png|jpe?g|webp)$/.test(safe)) {
+        return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'Images must be PNG, JPG or WebP' }) };
+      }
+      const clean = String(dataBase64 || '').replace(/^data:[^,]+,/, '');
+      if (!clean) {
+        return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'No image data received' }) };
+      }
+      if (Buffer.from(clean, 'base64').length > 600 * 1024) {
+        return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'Image is too large, please use a smaller one' }) };
+      }
+      const path = `sponsors/${Date.now()}-${safe}`;
+      await ghPut(token, path, clean, undefined, `Add sponsor logo ${safe}`);
+      return { statusCode: 200, headers: corsHeaders, body: JSON.stringify({ ok: true, url: `/${path}` }) };
+    }
     const now   = new Date();
     const label = `${String(now.getDate()).padStart(2,'0')}/${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][now.getMonth()]}/${now.getFullYear()}`;
 
