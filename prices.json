@@ -339,7 +339,7 @@
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
-      "notes": "",
+      "notes": "Discount Card",
       "date": "07/Dec",
       "group": "ldm",
       "lat": 49.45871,
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 95.66,
-    "today": 90.51
+    "today": 89.51
   },
   "heating_oil": {
     "suppliers": [
