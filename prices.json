@@ -541,6 +541,16 @@
       "slot": "bottom",
       "start": "2026-12-05",
       "end": "2027-12-05"
+    },
+    {
+      "id": 1796671092082,
+      "name": "Vale Service Station",
+      "tagline": "FREE CAR WASH WORTH £11",
+      "url": "",
+      "image": "/sponsors/1796671075816-logo.jpg",
+      "slot": "top",
+      "start": "2026-12-07",
+      "end": "2026-12-20"
     }
   ]
 }
