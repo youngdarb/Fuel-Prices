@@ -78,8 +78,8 @@
     },
     {
       "name": "ATF Castel (Thompsons)",
-      "unleaded": 182.9,
-      "diesel": 198.9,
+      "unleaded": 178.9,
+      "diesel": 195.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
@@ -393,8 +393,8 @@
     },
     {
       "name": "ATF Barras",
-      "unleaded": 182.9,
-      "diesel": 198.9,
+      "unleaded": 178.9,
+      "diesel": 195.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
@@ -408,8 +408,8 @@
     }
   ],
   "average": {
-    "unleaded": 185,
-    "diesel": 200.4
+    "unleaded": 184.6,
+    "diesel": 200.2
   },
   "brent_crude": {
     "high": 130.59,
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 95.66,
-    "today": 93.3
+    "today": 91.86
   },
   "heating_oil": {
     "suppliers": [
