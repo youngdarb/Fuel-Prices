@@ -417,17 +417,17 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 95.66,
-    "today": 92.39
+    "today": 90.72
   },
   "heating_oil": {
     "suppliers": [
       {
         "name": "ATF Fuels",
-        "price_500l": 119,
-        "price_700l": 118,
-        "price_900l": 117,
+        "price_500l": 120,
+        "price_700l": 119,
+        "price_900l": 118,
         "tel": "",
-        "notes": "ATF Smart 125.0 Premium 127.00 (900L)"
+        "notes": "ATF Smart 117.0 Premium 119.00 (900L)"
       },
       {
         "name": "CIFL (Planned del.)",
