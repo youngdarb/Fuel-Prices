@@ -3,14 +3,14 @@
   "stations": [
     {
       "name": "Co-Op L'Aumone",
-      "unleaded": 180.9,
+      "unleaded": 180.5,
       "diesel": 197.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "Rubis supplied",
-      "date": "05/Dec",
+      "date": "07/Dec",
       "group": "coop",
       "lat": 49.4652794,
       "lng": -2.5729759,
@@ -18,14 +18,14 @@
     },
     {
       "name": "Co-Op En Route St Sampson",
-      "unleaded": 180.9,
+      "unleaded": 180.5,
       "diesel": 197.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "Rubis supplied",
-      "date": "05/Dec",
+      "date": "07/Dec",
       "group": "coop",
       "lat": 49.4745171,
       "lng": -2.5296965,
@@ -213,14 +213,14 @@
     },
     {
       "name": "Co-Op St Martin",
-      "unleaded": 180.9,
+      "unleaded": 180.5,
       "diesel": 197.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "05/Dec",
+      "date": "07/Dec",
       "group": "coop",
       "lat": 49.4344,
       "lng": -2.55185,
@@ -228,14 +228,14 @@
     },
     {
       "name": "Co-Op Forest",
-      "unleaded": 180.9,
+      "unleaded": 180.5,
       "diesel": 197.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "05/Dec",
+      "date": "07/Dec",
       "group": "coop",
       "lat": 49.42976,
       "lng": -2.60102,
@@ -243,14 +243,14 @@
     },
     {
       "name": "Co-Op St Andrew",
-      "unleaded": 180.9,
+      "unleaded": 180.5,
       "diesel": 197.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "05/Dec",
+      "date": "07/Dec",
       "group": "coop",
       "lat": 49.44831,
       "lng": -2.56425,
@@ -408,7 +408,7 @@
     }
   ],
   "average": {
-    "unleaded": 184.6,
+    "unleaded": 184.5,
     "diesel": 200.2
   },
   "brent_crude": {
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 95.66,
-    "today": 91.86
+    "today": 92.39
   },
   "heating_oil": {
     "suppliers": [
