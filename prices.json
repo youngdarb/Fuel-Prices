@@ -423,9 +423,9 @@
     "suppliers": [
       {
         "name": "ATF Fuels",
-        "price_500l": 126,
-        "price_700l": 125,
-        "price_900l": 124,
+        "price_500l": 119,
+        "price_700l": 118,
+        "price_900l": 117,
         "tel": "",
         "notes": "ATF Smart 125.0 Premium 127.00 (900L)"
       },
