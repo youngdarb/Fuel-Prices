@@ -63,14 +63,14 @@
     },
     {
       "name": "Braye Road Garage (CIFL)",
-      "unleaded": 184.9,
+      "unleaded": 183.9,
       "diesel": 199.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL OWNED",
-      "date": "01/Dec",
+      "date": "08/Dec",
       "group": "cifl",
       "lat": 49.48753,
       "lng": -2.52956,
@@ -408,7 +408,7 @@
     }
   ],
   "average": {
-    "unleaded": 184.4,
+    "unleaded": 184.3,
     "diesel": 200
   },
   "brent_crude": {
