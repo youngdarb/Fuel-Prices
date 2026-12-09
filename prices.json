@@ -40,7 +40,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL",
-      "date": "08/Dec",
+      "date": "09/Dec",
       "group": null,
       "lat": 49.47907,
       "lng": -2.52142,
@@ -55,7 +55,7 @@
       "bio_diesel": 239.9,
       "df_diesel": null,
       "notes": "CIFL MANAGED",
-      "date": "08/Dec",
+      "date": "09/Dec",
       "group": "cifl",
       "lat": 49.4767776,
       "lng": -2.5611685,
@@ -70,7 +70,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL OWNED",
-      "date": "08/Dec",
+      "date": "09/Dec",
       "group": "cifl",
       "lat": 49.48753,
       "lng": -2.52956,
@@ -108,9 +108,9 @@
     },
     {
       "name": "Le Mont Saint",
-      "unleaded": 186.9,
-      "diesel": 202.9,
-      "super": 196.9,
+      "unleaded": 181.9,
+      "diesel": 199.9,
+      "super": 194.9,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
@@ -145,7 +145,7 @@
       "bio_diesel": null,
       "df_diesel": 107.5,
       "notes": "GPD, Prize draw entry 2x£50 fuel",
-      "date": "07/Dec",
+      "date": "09/Dec",
       "group": null,
       "lat": 49.4964766,
       "lng": -2.5163108,
@@ -190,7 +190,7 @@
       "bio_diesel": null,
       "df_diesel": 104,
       "notes": "4p off with Rubis Card",
-      "date": "07/Dec",
+      "date": "09/Dec",
       "group": "vc",
       "lat": 49.4726415,
       "lng": -2.5841675,
@@ -408,16 +408,16 @@
     }
   ],
   "average": {
-    "unleaded": 184.3,
-    "diesel": 200
+    "unleaded": 184.1,
+    "diesel": 199.9
   },
   "brent_crude": {
     "high": 130.59,
     "high_date": "Mar '22",
     "low": 55.81,
     "low_date": "Jan '21",
-    "last_week": 94.79,
-    "today": 89.96
+    "last_week": 95.33,
+    "today": 87.87
   },
   "heating_oil": {
     "suppliers": [
