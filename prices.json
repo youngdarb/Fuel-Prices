@@ -318,14 +318,14 @@
     },
     {
       "name": "St Martins Garage (CIFL)",
-      "unleaded": 181.9,
-      "diesel": 197.9,
-      "super": 195.9,
+      "unleaded": 180.9,
+      "diesel": 196.9,
+      "super": 194.9,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "01/Dec",
+      "date": "11/Dec",
       "group": null,
       "lat": 49.43682,
       "lng": -2.55421,
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 91.63,
-    "today": 83.36
+    "today": 82.05
   },
   "heating_oil": {
     "suppliers": [
