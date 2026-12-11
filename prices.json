@@ -153,14 +153,14 @@
     },
     {
       "name": "Jeffrey's Service Station (CIFL)",
-      "unleaded": 183.9,
-      "diesel": 199.9,
-      "super": 195.9,
+      "unleaded": 182.9,
+      "diesel": 198.9,
+      "super": 194.9,
       "marine": null,
       "bio_diesel": 239.9,
       "df_diesel": null,
       "notes": "CIFL OWNED. Super is 97 RON",
-      "date": "01/Dec",
+      "date": "11/Dec",
       "group": null,
       "lat": 49.4462445,
       "lng": -2.55357,
@@ -408,7 +408,7 @@
     }
   ],
   "average": {
-    "unleaded": 184,
+    "unleaded": 183.9,
     "diesel": 199.8
   },
   "brent_crude": {
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 91.63,
-    "today": 82.05
+    "today": 83.34
   },
   "heating_oil": {
     "suppliers": [
