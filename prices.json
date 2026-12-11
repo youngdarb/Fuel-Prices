@@ -1,5 +1,5 @@
 {
-  "updated": "10/Dec/2026",
+  "updated": "11/Dec/2026",
   "stations": [
     {
       "name": "Co-Op L'Aumone",
@@ -123,14 +123,14 @@
     },
     {
       "name": "Doyle Motors",
-      "unleaded": 183.9,
-      "diesel": 199.9,
-      "super": 196.9,
+      "unleaded": 182.9,
+      "diesel": 198.9,
+      "super": 195.9,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL 2p off with Loyalty Card. Super is 97 RON",
-      "date": "01/Dec",
+      "date": "11/Dec",
       "group": null,
       "lat": 49.4582297,
       "lng": -2.5456378,
@@ -408,16 +408,16 @@
     }
   ],
   "average": {
-    "unleaded": 184.1,
-    "diesel": 199.9
+    "unleaded": 184,
+    "diesel": 199.8
   },
   "brent_crude": {
     "high": 130.59,
     "high_date": "Mar '22",
     "low": 55.81,
     "low_date": "Jan '21",
-    "last_week": 92.94,
-    "today": 90.43
+    "last_week": 91.63,
+    "today": 83.36
   },
   "heating_oil": {
     "suppliers": [
