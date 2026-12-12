@@ -1,5 +1,5 @@
 {
-  "updated": "11/Dec/2026",
+  "updated": "12/Dec/2026",
   "stations": [
     {
       "name": "Co-Op L'Aumone",
@@ -258,14 +258,14 @@
     },
     {
       "name": "Forest Road Garage (no price displayed)",
-      "unleaded": 191.9,
-      "diesel": 204.9,
+      "unleaded": 188.9,
+      "diesel": 200.9,
       "super": 238.7,
       "marine": null,
       "bio_diesel": 216.6,
       "df_diesel": null,
       "notes": "PRICES NOT DISPLAYED, PLEASE CHECK",
-      "date": "01/Dec",
+      "date": "12/Dec",
       "group": null,
       "lat": 49.43403,
       "lng": -2.57827,
@@ -408,8 +408,8 @@
     }
   ],
   "average": {
-    "unleaded": 183.9,
-    "diesel": 199.8
+    "unleaded": 183.8,
+    "diesel": 199.6
   },
   "brent_crude": {
     "high": 130.59,
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 91.63,
-    "today": 83.34
+    "today": 84.77
   },
   "heating_oil": {
     "suppliers": [
