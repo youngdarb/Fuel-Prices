@@ -70,7 +70,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL OWNED",
-      "date": "10/Dec",
+      "date": "12/Dec",
       "group": "cifl",
       "lat": 49.48753,
       "lng": -2.52956,
@@ -168,14 +168,14 @@
     },
     {
       "name": "Granada Motors",
-      "unleaded": 189.9,
-      "diesel": 203.9,
+      "unleaded": 186.9,
+      "diesel": 199.9,
       "super": null,
-      "marine": 168.9,
+      "marine": 165.9,
       "bio_diesel": null,
-      "df_diesel": 116.9,
+      "df_diesel": 112.9,
       "notes": "4p off with Rubis Card",
-      "date": "10/Dec",
+      "date": "12/Dec",
       "group": null,
       "lat": 49.4867,
       "lng": -2.51968,
@@ -190,7 +190,7 @@
       "bio_diesel": null,
       "df_diesel": 104,
       "notes": "4p off with Rubis Card",
-      "date": "09/Dec",
+      "date": "12/Dec",
       "group": "vc",
       "lat": 49.4726415,
       "lng": -2.5841675,
@@ -408,8 +408,8 @@
     }
   ],
   "average": {
-    "unleaded": 183.8,
-    "diesel": 199.6
+    "unleaded": 183.7,
+    "diesel": 199.4
   },
   "brent_crude": {
     "high": 130.59,
