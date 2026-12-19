@@ -1,5 +1,5 @@
 {
-  "updated": "18/Dec/2026",
+  "updated": "19/Dec/2026",
   "stations": [
     {
       "name": "Co-Op L'Aumone",
@@ -10,7 +10,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "Rubis supplied",
-      "date": "18/Dec",
+      "date": "19/Dec",
       "group": "coop",
       "lat": 49.4652794,
       "lng": -2.5729759,
@@ -25,7 +25,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "Rubis supplied",
-      "date": "18/Dec",
+      "date": "19/Dec",
       "group": "coop",
       "lat": 49.4745171,
       "lng": -2.5296965,
@@ -33,14 +33,14 @@
     },
     {
       "name": "Northern Motor Works",
-      "unleaded": 183.9,
-      "diesel": 199.9,
+      "unleaded": 182.9,
+      "diesel": 196.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL",
-      "date": "16/Dec",
+      "date": "19/Dec",
       "group": null,
       "lat": 49.47907,
       "lng": -2.52142,
@@ -220,7 +220,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "18/Dec",
+      "date": "19/Dec",
       "group": "coop",
       "lat": 49.4344,
       "lng": -2.55185,
@@ -235,7 +235,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "18/Dec",
+      "date": "19/Dec",
       "group": "coop",
       "lat": 49.42976,
       "lng": -2.60102,
@@ -250,7 +250,7 @@
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "",
-      "date": "18/Dec",
+      "date": "19/Dec",
       "group": "coop",
       "lat": 49.44831,
       "lng": -2.56425,
@@ -409,7 +409,7 @@
   ],
   "average": {
     "unleaded": 182.9,
-    "diesel": 198.4
+    "diesel": 198.3
   },
   "brent_crude": {
     "high": 130.59,
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 84.77,
-    "today": 87.27
+    "today": 90.02
   },
   "heating_oil": {
     "suppliers": [
