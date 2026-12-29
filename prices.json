@@ -48,14 +48,14 @@
     },
     {
       "name": "Camp du Roi Fuel Express (CIFL)",
-      "unleaded": 180.9,
+      "unleaded": 179.9,
       "diesel": 195.9,
       "super": 191.9,
       "marine": null,
       "bio_diesel": 239.9,
       "df_diesel": null,
       "notes": "CIFL MANAGED",
-      "date": "22/Dec",
+      "date": "29/Dec",
       "group": "cifl",
       "lat": 49.4767776,
       "lng": -2.5611685,
@@ -63,14 +63,14 @@
     },
     {
       "name": "Braye Road Garage (CIFL)",
-      "unleaded": 180.9,
+      "unleaded": 178.9,
       "diesel": 195.9,
       "super": null,
       "marine": null,
       "bio_diesel": null,
       "df_diesel": null,
       "notes": "CIFL OWNED",
-      "date": "22/Dec",
+      "date": "29/Dec",
       "group": "cifl",
       "lat": 49.48753,
       "lng": -2.52956,
@@ -408,7 +408,7 @@
     }
   ],
   "average": {
-    "unleaded": 181.8,
+    "unleaded": 181.7,
     "diesel": 197.8
   },
   "brent_crude": {
@@ -417,7 +417,7 @@
     "low": 55.81,
     "low_date": "Jan '21",
     "last_week": 90.61,
-    "today": 88.25
+    "today": 88.22
   },
   "heating_oil": {
     "suppliers": [
